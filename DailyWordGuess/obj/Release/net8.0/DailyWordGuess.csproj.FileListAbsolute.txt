@@ -1,0 +1,15 @@
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.AssemblyInfoInputs.cache
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.AssemblyInfo.cs
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.csproj.CoreCompileInputs.cache
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.sourcelink.json
+/workspace/DailyWordGuess/bin/Release/net8.0/DailyWordGuess
+/workspace/DailyWordGuess/bin/Release/net8.0/DailyWordGuess.deps.json
+/workspace/DailyWordGuess/bin/Release/net8.0/DailyWordGuess.runtimeconfig.json
+/workspace/DailyWordGuess/bin/Release/net8.0/DailyWordGuess.dll
+/workspace/DailyWordGuess/bin/Release/net8.0/DailyWordGuess.pdb
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.dll
+/workspace/DailyWordGuess/obj/Release/net8.0/refint/DailyWordGuess.dll
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.pdb
+/workspace/DailyWordGuess/obj/Release/net8.0/DailyWordGuess.genruntimeconfig.cache
+/workspace/DailyWordGuess/obj/Release/net8.0/ref/DailyWordGuess.dll
